@@ -1,0 +1,4 @@
+saloni|1234|saloni khare|177|saloni@gmail.com|aiml|3|9999999
+shall|1234|shall|143|shall@gmail.com|ds|4|9876543210
+hij|hij|hij'|234|hij|cs|2|23456789
+abc|abc|abc|134|abc|cs|3|876543219

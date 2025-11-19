@@ -1,0 +1,62 @@
+DSA|Which data structure uses LIFO?|Queue|Stack|Array|Stack
+DSA|Which data structure uses FIFO?|Queue|Stack|Tree|Queue
+DSA|Which traversal gives ascending order in BST?|Inorder|Preorder|Postorder|Inorder
+DSA|Which algorithm uses divide and conquer?|Merge Sort|Bubble Sort|Insertion Sort|Merge Sort
+DSA|Which structure is used in recursion?|Stack|Queue|Heap|Stack
+DSA|What is the worst-case time of binary search?|O(n)|O(log n)|O(n log n)|O(n)
+DSA|Which is not a linear data structure?|Array|Stack|Tree|Tree
+DSA|Which data structure is used in BFS?|Stack|Queue|Graph|Queue
+DSA|Which data structure uses priority?|Queue|Priority Queue|Stack|Priority Queue
+DSA|Which traversal in BST gives descending order?|Postorder|Reverse Inorder|Preorder|Reverse Inorder
+DSA|What is the best case of quick sort?|O(n)|O(n log n)|O(n^2)|O(n log n)
+DSA|Which sorting is stable?|Merge Sort|Quick Sort|Heap Sort|Merge Sort
+DSA|Which data structure is used in DFS?|Queue|Stack|Array|Stack
+DSA|Which data structure is used in function call?|Stack|Heap|Queue|Stack
+DSA|Which traversal visits left subtree first?|Inorder|Preorder|Postorder|Preorder
+DSA|Which sorting is non-comparison based?|Counting Sort|Merge Sort|Quick Sort|Counting Sort
+DSA|Which data structure supports random access?|Array|Stack|Queue|Array
+DSA|Which structure supports insertion at both ends?|Deque|Stack|Queue|Deque
+DSA|Which structure is used to evaluate postfix expression?|Queue|Stack|Tree|Stack
+DSA|Which data structure represents hierarchical data?|Stack|Tree|Array|Tree
+
+DBMS|Which language defines database schema?|DDL|DML|TCL|DDL
+DBMS|Which command removes all rows from a table?|DELETE|DROP|TRUNCATE|TRUNCATE
+DBMS|Which key uniquely identifies a record?|Primary key|Foreign key|Candidate key|Primary key
+DBMS|Which is not a type of SQL command?|DCL|DML|PCL|PCL
+DBMS|Which command is used to remove a table?|DROP|DELETE|REMOVE|DROP
+DBMS|Which operation combines tuples from two relations?|JOIN|UNION|INTERSECT|JOIN
+DBMS|Which constraint ensures unique values?|UNIQUE|NOT NULL|CHECK|UNIQUE
+DBMS|Which command changes table structure?|ALTER|UPDATE|RENAME|ALTER
+DBMS|Which of these is a DML command?|INSERT|CREATE|ALTER|INSERT
+DBMS|Which type of join returns matching and non-matching rows?|FULL OUTER JOIN|INNER JOIN|CROSS JOIN|FULL OUTER JOIN
+DBMS|Which is used to sort query result?|ORDER BY|GROUP BY|HAVING|ORDER BY
+DBMS|Which ensures referential integrity?|Foreign Key|Primary Key|Candidate Key|Foreign Key
+DBMS|Which function gives count of rows?|COUNT()|SUM()|AVG()|COUNT()
+DBMS|Which of these is a transaction control command?|COMMIT|DELETE|ALTER|COMMIT
+DBMS|Which command saves changes permanently?|COMMIT|ROLLBACK|SAVEPOINT|COMMIT
+DBMS|Which of the following is a database model?|Relational|Hierarchical|Both|Both
+DBMS|Which clause filters groups?|WHERE|HAVING|ORDER BY|HAVING
+DBMS|Which ensures that value is not NULL?|NOT NULL|UNIQUE|CHECK|NOT NULL
+DBMS|Which command is used to modify data?|UPDATE|ALTER|CREATE|UPDATE
+DBMS|Which language is used for access control?|DCL|DDL|DML|DCL
+
+PYTHON|Which keyword defines a function?|fun|def|function|def
+PYTHON|Which of these is immutable?|List|Tuple|Dictionary|Tuple
+PYTHON|What is the output of print(2**3)?|6|8|9|8
+PYTHON|Which of the following is a mutable type?|List|Tuple|String|List
+PYTHON|What is used to define a block in Python?|{}|Indentation|Brackets|Indentation
+PYTHON|Which method adds element to list?|push()|append()|add()|append()
+PYTHON|Which symbol is used for comments?|#|//|<!-- -->|#
+PYTHON|Which keyword is used for loop?|repeat|while|loop|while
+PYTHON|Which function returns length of list?|size()|count()|len()|len()
+PYTHON|Which module is used for random numbers?|random|math|os|random
+PYTHON|Which is used to open file?|open()|read()|file()|open()
+PYTHON|What is output of 5//2?|2.5|2|3|2
+PYTHON|What is default return value of function?|None|0|False|None
+PYTHON|Which data type is unordered?|Set|List|Tuple|Set
+PYTHON|What is used to handle exceptions?|try-except|if-else|for loop|try-except
+PYTHON|Which converts string to int?|int()|float()|str()|int()
+PYTHON|What is output of bool(0)?|True|False|None|False
+PYTHON|Which is not a keyword?|class|function|try|function
+PYTHON|What is output of 3*'ab'?|ab3|ababab|error|ababab
+PYTHON|Which loop executes at least once?|while|for|do-while|do-while
